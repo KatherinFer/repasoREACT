@@ -1,3 +1,18 @@
-navbar h1{
-        
+.navbar {
+    padding: 20px;
+    text-align: center;
+    background-color:darkseagreen;
+    
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+}
+
+nav a.activo {
+    font-weight: bold;
+    text-decoration: underline;
+    color:darkred;
 }

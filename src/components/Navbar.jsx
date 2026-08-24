@@ -4,11 +4,11 @@ import './Navbar.css';
 const Navbar = () => {
   return (
 
-    <nav>
-      <NavLink to="/">Inicio</NavLink>
-      <NavLink to="/cursos">Cursos</NavLink>
-      <NavLink to="/contacto">Contacto</NavLink>
-      <NavLink to="/acerca-de">Acerca de</NavLink>
+    <nav className="navbar">
+      <NavLink to="/" className={({ isActive }) => isActive ? 'activo' : ''}>Inicio</NavLink>
+      <NavLink to="/cursos" className={({ isActive }) => isActive ? 'activo' : ''}>Cursos</NavLink>
+      <NavLink to="/contacto" className={({ isActive }) => isActive ? 'activo' : ''}>Contacto</NavLink>
+      <NavLink to="/acerca-de" className={({ isActive }) => isActive ? 'activo' : ''}>Acerca de</NavLink>
     </nav>
     
   )

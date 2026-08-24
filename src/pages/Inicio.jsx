@@ -1,8 +1,9 @@
 //import React from 'react'
+import './Inicio.css';
 
 const Inicio = () => {
   return (
-    <div className="home">
+    <div className="inicio">
       <h1>¡Bienvenidos!</h1>
 
       <h2>Institución Educativa</h2>
